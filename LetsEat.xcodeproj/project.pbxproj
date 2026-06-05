@@ -1,0 +1,575 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10FC56E1572E27D86E7C8B4D /* URLResolverPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA6A2A826FF29FC8495CE98F /* URLResolverPreview.swift */; };
+		11AF9EF8EAE367AE92914779 /* PlacesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D759AAA667235C6C93CE6F02 /* PlacesService.swift */; };
+		13E01CA6A2913DAB2E428D69 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77119C4738D986B92A4B528 /* EmptyStateView.swift */; };
+		2024D20DE9EEB3F31A6647D7 /* RestaurantDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3ED90186922D0388DDA4A4 /* RestaurantDetailView.swift */; };
+		2DCB3D80A54B552064D17A67 /* PhotoCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25C35A8139846537712E127 /* PhotoCarouselView.swift */; };
+		37C64522DEAC25AE9FA3FA38 /* Restaurant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7664577C5BC7420ECD96733D /* Restaurant.swift */; };
+		3BDA823D0B720E4CFC71441D /* CloudKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73956C4D79D0219A94B9CE0 /* CloudKitService.swift */; };
+		3C1A7FFBF295803FEE6369F9 /* URLResolverServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27486F41BC158B7420410277 /* URLResolverServiceTests.swift */; };
+		423FCD764C48DC3CB1199195 /* RestaurantListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C3B77FE6988A3B187D979B1 /* RestaurantListView.swift */; };
+		4959D9926C2556AFE1ADC03D /* RestaurantModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3968449C0E7ED3F899906DBC /* RestaurantModelTests.swift */; };
+		688EEE6116AFEB7F4C85B64D /* RestaurantStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6340A6906DFEC6041B97404A /* RestaurantStore.swift */; };
+		7BC68B61A245518231C5B9FF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE8EA034ED338F435B0A88BB /* Assets.xcassets */; };
+		807CA98A4C3DB0A602FFFF21 /* PlacesServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 471B90F89D5AB9271652EC54 /* PlacesServiceTests.swift */; };
+		8CE9BD532DD19AF490426B80 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962B57A9FF0F625EFDEDFA86 /* MainView.swift */; };
+		8EE9CB5FE34BBF51124B945D /* LetsEatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 878EF6513A964DE83F79B6D4 /* LetsEatApp.swift */; };
+		AE82C7555E327E9192940735 /* RestaurantCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50D6AC07118A1E02923A01A /* RestaurantCard.swift */; };
+		B322C98C9A611BE075238834 /* RestaurantMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC69AE49F124FDBE384D87D /* RestaurantMapView.swift */; };
+		BE349070033D8D27CE70F494 /* CloudSharingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E897BD78D9E7CCCEE4C29D65 /* CloudSharingView.swift */; };
+		CC9FA608F3BF60C59A8ACDE7 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB797B2B8B8C476E5A11BD47 /* Config.swift */; };
+		EA7D65812399C81F1E35F687 /* URLResolverService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86F0747100293B32E8B7C99B /* URLResolverService.swift */; };
+		F92D760AA6FD11B4B9D984B9 /* AddRestaurantSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 386BA9BABFFAA36300ED6AA6 /* AddRestaurantSheet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D3C159505F33C1BD2B6ECAF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 639B446D710F492EC645CFE8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0E49EA61520BD719834D9838;
+			remoteInfo = LetsEat;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0C3B77FE6988A3B187D979B1 /* RestaurantListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantListView.swift; sourceTree = "<group>"; };
+		1FC69AE49F124FDBE384D87D /* RestaurantMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMapView.swift; sourceTree = "<group>"; };
+		27486F41BC158B7420410277 /* URLResolverServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLResolverServiceTests.swift; sourceTree = "<group>"; };
+		386BA9BABFFAA36300ED6AA6 /* AddRestaurantSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRestaurantSheet.swift; sourceTree = "<group>"; };
+		3968449C0E7ED3F899906DBC /* RestaurantModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantModelTests.swift; sourceTree = "<group>"; };
+		471B90F89D5AB9271652EC54 /* PlacesServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesServiceTests.swift; sourceTree = "<group>"; };
+		516F51F87519D9C1C8573CE9 /* LetsEatTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LetsEatTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6340A6906DFEC6041B97404A /* RestaurantStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantStore.swift; sourceTree = "<group>"; };
+		7664577C5BC7420ECD96733D /* Restaurant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Restaurant.swift; sourceTree = "<group>"; };
+		86F0747100293B32E8B7C99B /* URLResolverService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLResolverService.swift; sourceTree = "<group>"; };
+		878EF6513A964DE83F79B6D4 /* LetsEatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LetsEatApp.swift; sourceTree = "<group>"; };
+		962B57A9FF0F625EFDEDFA86 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		A73956C4D79D0219A94B9CE0 /* CloudKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitService.swift; sourceTree = "<group>"; };
+		BA6A2A826FF29FC8495CE98F /* URLResolverPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLResolverPreview.swift; sourceTree = "<group>"; };
+		BFD30414DB2CB8CE795CE3C1 /* LetsEat.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LetsEat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C25C35A8139846537712E127 /* PhotoCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoCarouselView.swift; sourceTree = "<group>"; };
+		C77119C4738D986B92A4B528 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		D759AAA667235C6C93CE6F02 /* PlacesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesService.swift; sourceTree = "<group>"; };
+		DD3ED90186922D0388DDA4A4 /* RestaurantDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantDetailView.swift; sourceTree = "<group>"; };
+		E15E627CCFDAAFC2CC85D6B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E89116CE83E0497744D26226 /* LetsEat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LetsEat.entitlements; sourceTree = "<group>"; };
+		E897BD78D9E7CCCEE4C29D65 /* CloudSharingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSharingView.swift; sourceTree = "<group>"; };
+		EB797B2B8B8C476E5A11BD47 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		EE8EA034ED338F435B0A88BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F50D6AC07118A1E02923A01A /* RestaurantCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantCard.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		085FB1A14D2EDA3473A3CDA1 /* Add */ = {
+			isa = PBXGroup;
+			children = (
+				386BA9BABFFAA36300ED6AA6 /* AddRestaurantSheet.swift */,
+				BA6A2A826FF29FC8495CE98F /* URLResolverPreview.swift */,
+			);
+			path = Add;
+			sourceTree = "<group>";
+		};
+		0BD9B423593D7610DD2B3357 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BFD30414DB2CB8CE795CE3C1 /* LetsEat.app */,
+				516F51F87519D9C1C8573CE9 /* LetsEatTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		216F041F6405F47BEC0B96D4 = {
+			isa = PBXGroup;
+			children = (
+				BCF3987F7C255A67B57DCC61 /* LetsEat */,
+				E413ECF6FCCE3E04DD3E0388 /* LetsEatTests */,
+				0BD9B423593D7610DD2B3357 /* Products */,
+			);
+			indentWidth = 4;
+			sourceTree = "<group>";
+			tabWidth = 4;
+			usesTabs = 0;
+		};
+		23475389A2EA20C1C5218451 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7664577C5BC7420ECD96733D /* Restaurant.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		345B36FC1B5DB7E339F9116D /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				C25C35A8139846537712E127 /* PhotoCarouselView.swift */,
+				DD3ED90186922D0388DDA4A4 /* RestaurantDetailView.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		3F06D804248232229A29FE49 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EB797B2B8B8C476E5A11BD47 /* Config.swift */,
+				878EF6513A964DE83F79B6D4 /* LetsEatApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4D67B2C22EA906C658F47519 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6340A6906DFEC6041B97404A /* RestaurantStore.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		5134573702091C1B1D876DEE /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				1FC69AE49F124FDBE384D87D /* RestaurantMapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		693C90978889DAFC3BCC4C30 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E897BD78D9E7CCCEE4C29D65 /* CloudSharingView.swift */,
+				C77119C4738D986B92A4B528 /* EmptyStateView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8287AA575A035A02522207DE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A73956C4D79D0219A94B9CE0 /* CloudKitService.swift */,
+				D759AAA667235C6C93CE6F02 /* PlacesService.swift */,
+				86F0747100293B32E8B7C99B /* URLResolverService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9F8400E3FF7DD5BBCD0C209D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				962B57A9FF0F625EFDEDFA86 /* MainView.swift */,
+				085FB1A14D2EDA3473A3CDA1 /* Add */,
+				345B36FC1B5DB7E339F9116D /* Detail */,
+				B6B2C6E2BAFCEF383CE73AAF /* List */,
+				5134573702091C1B1D876DEE /* Map */,
+				693C90978889DAFC3BCC4C30 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B6B2C6E2BAFCEF383CE73AAF /* List */ = {
+			isa = PBXGroup;
+			children = (
+				F50D6AC07118A1E02923A01A /* RestaurantCard.swift */,
+				0C3B77FE6988A3B187D979B1 /* RestaurantListView.swift */,
+			);
+			path = List;
+			sourceTree = "<group>";
+		};
+		BCF3987F7C255A67B57DCC61 /* LetsEat */ = {
+			isa = PBXGroup;
+			children = (
+				EE8EA034ED338F435B0A88BB /* Assets.xcassets */,
+				E15E627CCFDAAFC2CC85D6B2 /* Info.plist */,
+				E89116CE83E0497744D26226 /* LetsEat.entitlements */,
+				3F06D804248232229A29FE49 /* App */,
+				23475389A2EA20C1C5218451 /* Models */,
+				8287AA575A035A02522207DE /* Services */,
+				4D67B2C22EA906C658F47519 /* ViewModels */,
+				9F8400E3FF7DD5BBCD0C209D /* Views */,
+			);
+			path = LetsEat;
+			sourceTree = "<group>";
+		};
+		E413ECF6FCCE3E04DD3E0388 /* LetsEatTests */ = {
+			isa = PBXGroup;
+			children = (
+				471B90F89D5AB9271652EC54 /* PlacesServiceTests.swift */,
+				3968449C0E7ED3F899906DBC /* RestaurantModelTests.swift */,
+				27486F41BC158B7420410277 /* URLResolverServiceTests.swift */,
+			);
+			path = LetsEatTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E49EA61520BD719834D9838 /* LetsEat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD33BEE9F723F2E9F1614F77 /* Build configuration list for PBXNativeTarget "LetsEat" */;
+			buildPhases = (
+				37B46A5F83C011E6127A9D70 /* Sources */,
+				8536385843B566D3006248A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LetsEat;
+			packageProductDependencies = (
+			);
+			productName = LetsEat;
+			productReference = BFD30414DB2CB8CE795CE3C1 /* LetsEat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A5B55327E919F0F24B6883DA /* LetsEatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EAB2360D3CA4996563AC699C /* Build configuration list for PBXNativeTarget "LetsEatTests" */;
+			buildPhases = (
+				1153855A3BEE28F9DAEA6D23 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9525E264AC5C0F5797CF43CC /* PBXTargetDependency */,
+			);
+			name = LetsEatTests;
+			packageProductDependencies = (
+			);
+			productName = LetsEatTests;
+			productReference = 516F51F87519D9C1C8573CE9 /* LetsEatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		639B446D710F492EC645CFE8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					0E49EA61520BD719834D9838 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 22DB92A595B8240B99A4792D /* Build configuration list for PBXProject "LetsEat" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 216F041F6405F47BEC0B96D4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0BD9B423593D7610DD2B3357 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E49EA61520BD719834D9838 /* LetsEat */,
+				A5B55327E919F0F24B6883DA /* LetsEatTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8536385843B566D3006248A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BC68B61A245518231C5B9FF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1153855A3BEE28F9DAEA6D23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				807CA98A4C3DB0A602FFFF21 /* PlacesServiceTests.swift in Sources */,
+				4959D9926C2556AFE1ADC03D /* RestaurantModelTests.swift in Sources */,
+				3C1A7FFBF295803FEE6369F9 /* URLResolverServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37B46A5F83C011E6127A9D70 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F92D760AA6FD11B4B9D984B9 /* AddRestaurantSheet.swift in Sources */,
+				3BDA823D0B720E4CFC71441D /* CloudKitService.swift in Sources */,
+				BE349070033D8D27CE70F494 /* CloudSharingView.swift in Sources */,
+				CC9FA608F3BF60C59A8ACDE7 /* Config.swift in Sources */,
+				13E01CA6A2913DAB2E428D69 /* EmptyStateView.swift in Sources */,
+				8EE9CB5FE34BBF51124B945D /* LetsEatApp.swift in Sources */,
+				8CE9BD532DD19AF490426B80 /* MainView.swift in Sources */,
+				2DCB3D80A54B552064D17A67 /* PhotoCarouselView.swift in Sources */,
+				11AF9EF8EAE367AE92914779 /* PlacesService.swift in Sources */,
+				37C64522DEAC25AE9FA3FA38 /* Restaurant.swift in Sources */,
+				AE82C7555E327E9192940735 /* RestaurantCard.swift in Sources */,
+				2024D20DE9EEB3F31A6647D7 /* RestaurantDetailView.swift in Sources */,
+				423FCD764C48DC3CB1199195 /* RestaurantListView.swift in Sources */,
+				B322C98C9A611BE075238834 /* RestaurantMapView.swift in Sources */,
+				688EEE6116AFEB7F4C85B64D /* RestaurantStore.swift in Sources */,
+				10FC56E1572E27D86E7C8B4D /* URLResolverPreview.swift in Sources */,
+				EA7D65812399C81F1E35F687 /* URLResolverService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9525E264AC5C0F5797CF43CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0E49EA61520BD719834D9838 /* LetsEat */;
+			targetProxy = D3C159505F33C1BD2B6ECAF0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6189BFF8497E8CAA63F3D747 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.coreylewis.letseat.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LetsEat.app/LetsEat";
+			};
+			name = Release;
+		};
+		75491DDA1F553E96997C412F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		93B6876BDECBBC876779A676 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.coreylewis.letseat.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LetsEat.app/LetsEat";
+			};
+			name = Debug;
+		};
+		9F500F8C078152CDB520C49F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LetsEat/LetsEat.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = LetsEat/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.coreylewis.letseat;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BD1B895C6508D9EED79747B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CFA23DCD108D376D22B8572D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = LetsEat/LetsEat.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = LetsEat/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.coreylewis.letseat;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22DB92A595B8240B99A4792D /* Build configuration list for PBXProject "LetsEat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				75491DDA1F553E96997C412F /* Debug */,
+				BD1B895C6508D9EED79747B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CD33BEE9F723F2E9F1614F77 /* Build configuration list for PBXNativeTarget "LetsEat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFA23DCD108D376D22B8572D /* Debug */,
+				9F500F8C078152CDB520C49F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EAB2360D3CA4996563AC699C /* Build configuration list for PBXNativeTarget "LetsEatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				93B6876BDECBBC876779A676 /* Debug */,
+				6189BFF8497E8CAA63F3D747 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 639B446D710F492EC645CFE8 /* Project object */;
+}
