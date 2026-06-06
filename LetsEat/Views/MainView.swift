@@ -17,14 +17,20 @@ struct MainView: View {
 
     var body: some View {
         NavigationStack {
-            Group {
+            VStack(spacing: 0) {
+                // Toggle bar sits just below the navigation title
+                toggleBar
+
+                Divider()
+
+                // Main content
                 switch viewMode {
                 case .list: RestaurantListView()
                 case .map:  RestaurantMapView()
                 }
             }
             .navigationTitle("Let's Eat")
-            .navigationBarTitleDisplayMode(.large)
+            .navigationBarTitleDisplayMode(.inline)
             .toolbar { toolbarContent }
             .sheet(isPresented: $showAddSheet) {
                 AddRestaurantSheet()
@@ -49,19 +55,24 @@ struct MainView: View {
         }
     }
 
+    // MARK: - Toggle bar (sits below nav title)
+
+    private var toggleBar: some View {
+        Picker("View", selection: $viewMode) {
+            ForEach(ViewMode.allCases, id: \.self) { mode in
+                Image(systemName: mode.rawValue).tag(mode)
+            }
+        }
+        .pickerStyle(.segmented)
+        .padding(.horizontal, 16)
+        .padding(.vertical, 10)
+        .background(Color(.systemBackground))
+    }
+
     // MARK: - Toolbar
 
     @ToolbarContentBuilder
     private var toolbarContent: some ToolbarContent {
-        ToolbarItem(placement: .navigationBarLeading) {
-            Picker("View", selection: $viewMode) {
-                ForEach(ViewMode.allCases, id: \.self) { mode in
-                    Image(systemName: mode.rawValue).tag(mode)
-                }
-            }
-            .pickerStyle(.segmented)
-            .frame(width: 90)
-        }
         ToolbarItem(placement: .navigationBarTrailing) {
             HStack(spacing: 4) {
                 Button { Task { await shareList() } } label: {
